@@ -47,6 +47,11 @@ Invoice processing agent that extracts data from invoices using OCR and AI, vali
 
 ## Architecture
 
+![7-Layer Architecture](docs/diagrams/architecture-7-layer.png)
+
+*Where RAG sits in the stack — the 7-layer enterprise AI agent architecture.*
+
+
 ```
 invoice-processing-agent/
 │
